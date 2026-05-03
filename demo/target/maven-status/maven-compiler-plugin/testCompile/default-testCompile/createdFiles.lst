@@ -1,0 +1,3 @@
+demo\src\test\java\tests\BaseTest.class
+demo\src\test\java\tests\NegativeEndpointTests.class
+demo\src\test\java\tests\PositiveEndpointTests.class

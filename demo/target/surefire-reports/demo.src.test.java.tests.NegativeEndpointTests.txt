@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: demo.src.test.java.tests.NegativeEndpointTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.640 s -- in demo.src.test.java.tests.NegativeEndpointTests
