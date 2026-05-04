@@ -1,3 +1,9 @@
-demo\src\test\java\tests\BaseTest.class
-demo\src\test\java\tests\NegativeEndpointTests.class
-demo\src\test\java\tests\PositiveEndpointTests.class
+tests\TestLogoutSuccess.class
+tests\TestInvalidTokenFormat.class
+tests\TestActionWithoutLoginFails.class
+specs\APIRequest.class
+tests\BaseTest.class
+tests\TestLoginSuccess.class
+tests\TestActionAfterLogin.class
+tests\TestMissingApiKey.class
+specs\APIResponse.class

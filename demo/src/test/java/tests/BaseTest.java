@@ -1,4 +1,4 @@
-package demo.src.test.java.tests;
+package tests;
 
 import com.github.tomakehurst.wiremock.WireMockServer;
 import io.qameta.allure.Attachment;
@@ -8,6 +8,8 @@ import io.restassured.builder.ResponseSpecBuilder;
 import io.restassured.filter.log.LogDetail;
 import io.restassured.specification.RequestSpecification;
 import io.restassured.specification.ResponseSpecification;
+import specs.APIRequest;
+
 import org.junit.jupiter.api.*;
 
 import java.util.UUID;
@@ -42,35 +44,7 @@ public class BaseTest {
         configureFor("localhost", MOCK_PORT);
         
         RestAssured.baseURI = "http://localhost";
-        RestAssured.port = APP_PORT;
-        
-        requestSpec = new RequestSpecBuilder()
-                .setBaseUri("http://localhost")
-                .setPort(APP_PORT)
-                .addHeader("X-Api-Key", API_KEY)
-                .addHeader("Accept", "application/json")
-                .setContentType("application/x-www-form-urlencoded")
-                .log(LogDetail.ALL)
-                .build();
-        
-        successResponseSpec = new ResponseSpecBuilder()
-                .expectStatusCode(200)
-                .expectBody("result", equalTo("OK"))
-                .log(LogDetail.ALL)
-                .build();
-        
-        error400ResponseSpec = new ResponseSpecBuilder()
-                .expectStatusCode(400)
-                .expectBody("result", equalTo("ERROR"))
-                .log(LogDetail.ALL)
-                .build();
-        
-        error403ResponseSpec = new ResponseSpecBuilder()
-                .expectStatusCode(403)
-                .expectBody("result", equalTo("ERROR"))
-                .log(LogDetail.ALL)
-                .build();
-                
+        RestAssured.port = APP_PORT;             
     }
 
     @AfterAll
@@ -90,6 +64,6 @@ public class BaseTest {
     protected String attachResponseBody(String body) { return body; }
     
     protected RequestSpecification givenWithSpec() {
-        return with().spec(requestSpec);
+        return with().spec(APIRequest.requestSpec);
     }
 }

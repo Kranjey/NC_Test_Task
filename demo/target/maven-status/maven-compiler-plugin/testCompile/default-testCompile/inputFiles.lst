@@ -1,3 +1,9 @@
-C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\PositiveEndpointTests.java
+C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\TestActionWithoutLoginFails.java
+C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\TestMissingApiKey.java
+C:\Users\79371\source\NC_Test_Task\demo\src\test\java\specs\APIRequest.java
+C:\Users\79371\source\NC_Test_Task\demo\src\test\java\specs\APIResponse.java
+C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\TestLogoutSuccess.java
 C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\BaseTest.java
-C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\NegativeEndpointTests.java
+C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\TestActionAfterLogin.java
+C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\TestLoginSuccess.java
+C:\Users\79371\source\NC_Test_Task\demo\src\test\java\tests\TestInvalidTokenFormat.java
