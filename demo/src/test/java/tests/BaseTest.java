@@ -27,22 +27,15 @@ public class BaseTest {
     protected static final int MOCK_PORT = 8888;
     protected static final String API_KEY = "qazWSXedc";
     
-    // Уникальный токен для каждого теста (изоляция при параллельном запуске)
     protected String getUniqueToken() {
         return UUID.randomUUID().toString().replace("-", "").toUpperCase();
     }
-
-    protected static RequestSpecification requestSpec;
-    protected static ResponseSpecification successResponseSpec;
-    protected static ResponseSpecification error400ResponseSpec;
-    protected static ResponseSpecification error403ResponseSpec;
 
     @BeforeAll
     static void setUpAll() {
         wireMockServer = new WireMockServer(MOCK_PORT);
         wireMockServer.start();
         configureFor("localhost", MOCK_PORT);
-        
         RestAssured.baseURI = "http://localhost";
         RestAssured.port = APP_PORT;             
     }
