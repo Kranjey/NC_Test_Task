@@ -1,9 +1,9 @@
-tests\TestLogoutSuccess.class
-tests\TestInvalidTokenFormat.class
-tests\TestActionWithoutLoginFails.class
+tests\ActionAfterLoginTest.class
+tests\InvalidTokenFormatTest.class
 specs\APIRequest.class
 tests\BaseTest.class
-tests\TestLoginSuccess.class
-tests\TestActionAfterLogin.class
-tests\TestMissingApiKey.class
+tests\ActionWithoutLoginFailsTest.class
 specs\APIResponse.class
+tests\LoginSuccessTest.class
+tests\MissingApiKeyTest.class
+tests\LogoutSuccessTest.class
